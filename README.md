@@ -4,6 +4,21 @@
 открывается в отдельном окне; вся 3D-сцена проецируется вручную, без
 3D-движка.
 
+## Скриншоты
+
+<table>
+  <tr>
+    <td><a href="screenshots/menu.png"><img src="screenshots/menu.png" alt="Меню выбора режима" width="100%"></a></td>
+    <td><a href="screenshots/classic.png"><img src="screenshots/classic.png" alt="Классический режим" width="100%"></a></td>
+    <td><a href="screenshots/maze.png"><img src="screenshots/maze.png" alt="Режим лабиринта" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Меню</td>
+    <td align="center">Классика</td>
+    <td align="center">Лабиринт</td>
+  </tr>
+</table>
+
 ## Запуск
 
 ```sh
